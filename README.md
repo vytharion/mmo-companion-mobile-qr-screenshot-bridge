@@ -67,11 +67,11 @@ Step through the lessons chronologically. Each commit leaves the tree in a runna
 
 | Step | Commit | Description |
 |---|---|---|
-| 0 | scaffold | init: project scaffold |
-| 1 | Lesson 1 | Loadout payload schema + QR encoder |
-| 2 | Lesson 2 | Screenshot ROI capture + hotkey trigger |
-| 3 | Lesson 3 | Always-on-top QR display window |
-| 4 | Lesson 4 | Phone-side static PWA scanner |
+| 0 | [`00be640`](https://github.com/vytharion/mmo-companion-mobile-qr-screenshot-bridge/commit/00be640) | init: project scaffold |
+| 1 | [`d55a6aa`](https://github.com/vytharion/mmo-companion-mobile-qr-screenshot-bridge/commit/d55a6aa) | Loadout payload schema + QR encoder |
+| 2 | [`8ca3c17`](https://github.com/vytharion/mmo-companion-mobile-qr-screenshot-bridge/commit/8ca3c17) | Screenshot ROI capture + hotkey trigger |
+| 3 | [`79335b4`](https://github.com/vytharion/mmo-companion-mobile-qr-screenshot-bridge/commit/79335b4) | Always-on-top QR display window + CLI |
+| 4 | [`03fda94`](https://github.com/vytharion/mmo-companion-mobile-qr-screenshot-bridge/commit/03fda94) | Phone-side zxing PWA scanner |
 
 To replay a specific step:
 
